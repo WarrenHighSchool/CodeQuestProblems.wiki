@@ -4,7 +4,7 @@ Welcome to the CodeQuestProblems wiki!
 # Strategy For Solving CodeQuest Problems:
 
 ## Understanding How Problems Are Given and Must Be Solved 
-All CodeQuest problems have you read from an input file, and get a certain output(which is created from your code). You can do this either using a `BufferedReader` or a `Scanner`. For my problems, I use a `BufferedReader`to read and parse through input files in my solutions. Each problem is unique to how you must read the input file, but all problems that are past the year 2015 always have the amount of test cases as the first line in the text file. Test cases must be looped through, and generally data from one test case will have no correlation to a different test case.
+All CodeQuest problems have you read from an input file, and get a certain output(which is created from your code). You can do this either using a `BufferedReader` or a `Scanner`. For my problems, I use a `BufferedReader`to read and parse through input files in my solutions. Each problem is unique to how you must read the input file, but all problems that are past the year 2015 always have the amount of test cases as the first line in the text file. Test cases must be looped through, and generally data from one test case will have no correlation to a different test case. Also, since the BufferedReader sequentially reads line, one must be careful to use loops to call br.readLine() properly.
 ### The BufferedReader Class
 Docs for the BufferedReader class can be found at ([BufferedReader docs](https://docs.oracle.com/javase/7/docs/api/java/io/BufferedReader.html)). Each problem must have an import for both the `BufferedReader` class and the `FileReader` class: 
 
@@ -29,8 +29,11 @@ The `BufferedReader` always returns a String of what is read, but in a lot of in
     //Convert from String to double
     //Read line 
     String inLine = br.readLine(); //Contains value that is a number. For example: "3.14"
+    //Convert to double
+    double inValue = Double.parseDouble(br.readLine());
 which can overall be shortened to: 
 
     int testCases = Integer.parseInt(br.readLine());
-    and 
+and 
+
     double inValue = Double.parseDouble(br.readLine());
