@@ -17,3 +17,20 @@ To instantiate a `BufferedReader` instance, we do the following(assuming there i
 
     BufferedReader br = new BufferedReader(new FileReader(filePath));
 
+### Integer.parseInt() and Double.parseDouble()
+The `BufferedReader` always returns a String of what is read, but in a lot of instances, we need an actual integer or double value. If the string value read contains only numbers, we can convert to what we need:
+
+    //Convert from String to int 
+    //Read line
+    String inLine = br.readLine(); //Contains value that is only integer. For example: "4"
+    //Convert to int 
+    int testCases = Integer.parseInt(inLine);
+    
+    //Convert from String to double
+    //Read line 
+    String inLine = br.readLine(); //Contains value that is a number. For example: "3.14"
+which can overall be shortened to: 
+
+    int testCases = Integer.parseInt(br.readLine());
+    and 
+    double inValue = Double.parseDouble(br.readLine());
