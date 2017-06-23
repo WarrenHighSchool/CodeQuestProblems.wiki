@@ -11,5 +11,9 @@ Docs for the BufferedReader class can be found at ([BufferedReader docs](https:/
     import java.io.BufferedReader;
     import java.io.FileReader;
 
+****In order for `IOException` and `FileNotFoundException` to be thrown, either they have to be declared after the header for `main`, or a try-catch method must be used. Refer to the exception throwing wiki for details.
 
+To instantiate a `BufferedReader` instance, we do the following(assuming there is a String variable named filePath properly pointing to the input file)
+
+    BufferedReader br = new BufferedReader(new FileReader(filePath));
 
