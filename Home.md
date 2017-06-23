@@ -3,8 +3,13 @@ Welcome to the CodeQuestProblems wiki!
 [CodeQuest Main Website](http://www.lockheedmartin.com/us/who-we-are/community/codequest.html)
 # Strategy For Solving CodeQuest Problems:
 
-### Understanding How Problems Are Given and Gust Be Solved 
-All CodeQuest problems have you read from an input file, and get a certain output(which is created from your code). You can do this either using a `BufferedReader` or a `Scanner`
+## Understanding How Problems Are Given and Must Be Solved 
+All CodeQuest problems have you read from an input file, and get a certain output(which is created from your code). You can do this either using a `BufferedReader` or a `Scanner`. For my problems, I use a `BufferedReader`to read and parse through input files in my solutions. Each problem is unique to how you must read the input file, but all problems that are past the year 2015 always have the amount of test cases as the first line in the text file. Test cases must be looped through, and generally data from one test case will have no correlation to a different test case.
+### The BufferedReader Class
+Docs for the BufferedReader class can be found at ([BufferedReader docs](https://docs.oracle.com/javase/7/docs/api/java/io/BufferedReader.html)). Each problem must have an import for both the `BufferedReader` class and the `FileReader` class: 
+
+    import java.io.BufferedReader;
+    import java.io.FileReader;
 
 
 
