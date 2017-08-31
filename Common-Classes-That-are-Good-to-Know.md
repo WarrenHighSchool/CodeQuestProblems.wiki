@@ -1,0 +1,32 @@
+Some classes are good to know in Java just for the sake of knowing them. In CodeQuest, it is important to know some classes and their methods that could be used to save a lot of time. Here is a list of the classes that I find very useful and use throughout my solutions.
+
+## java.text.DecimalFormat and java.math.RoundingMode
+Before using these, we must import these into the program: `import java.text.DecimalFormat;`
+`import java.math.RoundingMode;`.
+Before talking about how to use RoundingMode we must discuss how we could get it configured for the majority of CodeQuest problems. The RoundingMode class is an enum that can be used with a DecimalFormat object. This is done by using `df.setRoundingMode(RoundingMode.selectEnum);` which sets which type of rounding mode should be used. More information about different types of roundings modes can be found [here](https://docs.oracle.com/javase/7/docs/api/java/math/RoundingMode.html). For the sake of our problems, we will use `RoundingMode.HALF_UP`, since this follows basic rounding rules(if number to the right is greater than 5, round up, while also taking other things into account). 
+### Instantiating the DecimalFormat object
+In order to have the DecimalFormat class work the way we want it to, we must configure it with a certain pattern. This can be configured with a String in the Constructor of the DecimalFormat class. Characters used to configure the pattern can be found [here.](https://docs.oracle.com/javase/7/docs/api/java/text/DecimalFormat.html). For our sake, we will be using the '#' character and sometimes the '0' character, depending on our problem. 
+
+So when a problem asks for a number rounded to x digits, we want the pattern to match that. For example, in ProblemPacket2015, number 4 wants the decimal to the nearest 1 decimal, including zeros after the decimal. So to instantiate the DecimalFormat properly, we use the pattern "0.0", since this will have any number(including zero) before the decimal, and go up to one decimal place, also including zeros: 
+`DecimalFormat df = new DecimalFormat("0.0");`
+
+And don't forget to set the rounding mode:
+ 
+`df.setRoundingMode(RoundingMode.HALF_UP);`
+
+### Using the DecimalFormat object
+Using the DecimalFormat object once it is configured it easy. This is done by using the format method:
+
+`df.format(doubleAmt);`
+
+In the Prob04(2015) example mentioned earlier, we can using DecimalFormat to round off our long decimal to one place:
+
+    if(scale.equals("C")){
+        //Convert from C to F
+        double newTemp = (double)(((9.0/5) * origTempDbl + 0.0) + 32);
+        System.out.println(line + " = " + df.format(newTemp) + " F");
+    } else{
+        //Convert from F to C
+        double newTemp = (double)((5.0/9)*(origTempDbl - 32));
+        System.out.println(line + " = " + df.format(newTemp) + " C");
+    }
