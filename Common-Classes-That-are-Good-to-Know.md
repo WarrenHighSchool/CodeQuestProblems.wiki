@@ -33,3 +33,8 @@ In the Prob04(2015) example mentioned earlier, we can using DecimalFormat to rou
         double newTemp = (double)((5.0/9)*(origTempDbl - 32));
         System.out.println(line + " = " + df.format(newTemp) + " C");
     }
+
+## java.util.HashMap
+A HashMap is a data structure that is a bit different from others. They have great benefits, but also could have weaknesses. A key and a value system is used, where the key could be considered as an index(in something like an ArrayList). A Hashmap has two data sets, which have each key map to a certain value. For example, if you wanted to count the amount of times the String "Meow" has appeared, you can set the hashmap key to "Meow", and the hashmap value to an integer. Every time "Meow" appeared, that value for that specific key would increment. 
+
+In something like an ArrayList, and index could be used to access elements in that list. With a hashmap, you can't use simple integers for indexes. **NOT FINISHED**
