@@ -1,3 +1,5 @@
+*Please note that I will be adding a lot more to this list as time goes along
+
 Some classes are good to know in Java just for the sake of knowing them. In CodeQuest, it is important to know some classes and their methods that could be used to save a lot of time. Here is a list of the classes that I find very useful and use throughout my solutions.
 
 ## java.text.DecimalFormat and java.math.RoundingMode
