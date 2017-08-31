@@ -10,6 +10,7 @@ Before talking about how to use RoundingMode we must discuss how we could get it
 In order to have the DecimalFormat class work the way we want it to, we must configure it with a certain pattern. This can be configured with a String in the Constructor of the DecimalFormat class. Characters used to configure the pattern can be found [here.](https://docs.oracle.com/javase/7/docs/api/java/text/DecimalFormat.html). For our sake, we will be using the '#' character and sometimes the '0' character, depending on our problem. 
 
 So when a problem asks for a number rounded to x digits, we want the pattern to match that. For example, in ProblemPacket2015, number 4 wants the decimal to the nearest 1 decimal, including zeros after the decimal. So to instantiate the DecimalFormat properly, we use the pattern "0.0", since this will have any number(including zero) before the decimal, and go up to one decimal place, also including zeros: 
+
 `DecimalFormat df = new DecimalFormat("0.0");`
 
 And don't forget to set the rounding mode:
