@@ -35,6 +35,22 @@ In the Prob04(2015) example mentioned earlier, we can using DecimalFormat to rou
     }
 
 ## java.util.HashMap
-A HashMap is a data structure that is a bit different from others. They have great benefits, but also could have weaknesses. A key and a value system is used, where the key could be considered as an index(in something like an ArrayList). A Hashmap has two data sets, which have each key map to a certain value. For example, if you wanted to count the amount of times the String "Meow" has appeared, you can set the hashmap key to "Meow", and the hashmap value to an integer. Every time "Meow" appeared, that value for that specific key would increment. 
+A full explanation of a HashMap can be found [here](https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html). A HashMap is a data structure that is a bit different from others. They have great benefits, but also could have weaknesses. A key and a value system is used, where the key could be considered as an index(in something like an ArrayList). A Hashmap has two data sets, which have each key map to a certain value. For example, if you wanted to count the amount of times the String "Meow" has appeared, you can set the hashmap key to "Meow", and the hashmap value to an integer. Every time "Meow" appeared, that value for that specific key would increment. 
 
-In something like an ArrayList, and index could be used to access elements in that list. With a hashmap, you can't use simple integers for indexes. **NOT FINISHED**
+In something like an ArrayList, and index could be used to access elements in that list. With a hashmap, you can't use simple integers for indexes. Instead, you can get a value by using its respective key. For example, if there was a hasmap which mapped Strings to integers, I would retreive an integer using a get method and passing a String as an argument.
+
+A common way to approach hashmaps and their data value could be a bit confusing at first, but as it is practiced more it becomes less and less confusing. The way I use hashmaps to store data is to take that bit of data, and check if it exists in the hashmap(`HashMap.hasKey()`). If it does not, create that key and set a value for it(is dependent upon the problem). If it does, then simply change that key's value appropriately(again, is dependent on what the problem is asking).
+
+## Instantiating a HashMap
+Instantiation of a HashMap goes like so:
+
+`HashMap<K,V> map = new HashMap<>();`
+Where K is a key, and V is a value for that key.
+
+For example, to instantiate a HashMap to store how many times a String appears, we use a String as the K and an Integer as the V:
+
+`HashMap<String, Integer> mappings = new HashMap<>();`
+
+## HashMap methods
+Obviously there are important methods to come along with a HashMap. While there are many, I'm going to list the main ones that I use.
+*NOT FINISHED*
