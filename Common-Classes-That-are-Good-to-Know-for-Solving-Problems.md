@@ -75,3 +75,5 @@ Notice how it didn't repeat "the number 4 appears (2) time(s)" and "the number (
 
 Notice how I used bold, as these relate to the methods actually used. 
 
+## HashMap methods
+Obviously there are important methods to come along with a HashMap. While there are many, I'm going to list the main ones that I use to solve these problems. In [Prob09(2013)](https://github.com/WarrenHighSchool/CodeQuestProblems/blob/master/src/cq2013/Prob09.java), we have to find mean, median and mode. We will be concentrating on the mode part. On the problem packet, it says that if there are multiple modes, they should be listed as well. We can use a hashmap to keep track of how the numbers and how many times certain specific numbers have appeared. **NOT FINISHED**
