@@ -3,8 +3,15 @@
 Some classes are good to know in Java just for the sake of knowing them. In CodeQuest, it is important to know some classes and their methods that could be used to save a lot of time. Here is a list of the classes that I find very useful and use throughout my solutions.
 
 ## java.text.DecimalFormat and java.math.RoundingMode
-Before using these, we must import these into the program: `import java.text.DecimalFormat;`
-`import java.math.RoundingMode;`.
+***
+
+
+Before using these, we must import these into the program: 
+
+`import java.text.DecimalFormat;`
+
+`import java.math.RoundingMode;`
+
 Before talking about how to use RoundingMode we must discuss how we could get it configured for the majority of CodeQuest problems. The RoundingMode class is an enum that can be used with a DecimalFormat object. This is done by using `df.setRoundingMode(RoundingMode.selectEnum);` which sets which type of rounding mode should be used. More information about different types of roundings modes can be found [here](https://docs.oracle.com/javase/7/docs/api/java/math/RoundingMode.html). For the sake of our problems, we will use `RoundingMode.HALF_UP`, since this follows basic rounding rules(if number to the right is greater than 5, round up, while also taking other things into account). 
 ### Instantiating the DecimalFormat object
 In order to have the DecimalFormat class work the way we want it to, we must configure it with a certain pattern. This can be configured with a String in the Constructor of the DecimalFormat class. Characters used to configure the pattern can be found [here.](https://docs.oracle.com/javase/7/docs/api/java/text/DecimalFormat.html). For our sake, we will be using the '#' character and sometimes the '0' character, depending on our problem. 
@@ -35,6 +42,8 @@ In the Prob04(2015) example mentioned earlier, we can using DecimalFormat to rou
     }
 
 ## java.util.HashMap
+***
+
 A full explanation of a HashMap can be found [here](https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html). A HashMap is a data structure that is a bit different from others. They have great benefits, but also could have weaknesses. A key and a value system is used, where the key could be considered as an index(in something like an ArrayList). A Hashmap has two data sets, which have each key map to a certain value. For example, if you wanted to count the amount of times the String "Meow" has appeared, you can set the hashmap key to "Meow", and the hashmap value to an integer. Every time "Meow" appeared, that value for that specific key would increment. 
 
 In something like an ArrayList, and index could be used to access elements in that list. With a hashmap, you can't use simple integers for indexes. Instead, you can get a value by using its respective key. For example, if there was a hasmap which mapped Strings to integers, I would retreive an integer using a get method and passing a String as an argument.
@@ -51,6 +60,18 @@ For example, to instantiate a HashMap to store how many times a String appears, 
 
 `HashMap<String, Integer> mappings = new HashMap<>();`
 
-## HashMap methods
-Obviously there are important methods to come along with a HashMap. While there are many, I'm going to list the main ones that I use.
-*NOT FINISHED*
+## Quick example
+Before getting into the methods of the HashMap class, we must think about a certain problem and how it can be solved using a hashmap. 
+
+    Consider the following data set: {4, 2, 6, 3, 2, 4, 5, 1},
+    the number '4' appears (2) time(s)
+    the number '2' appears (2) time(s)
+    the number '6' appears (1) time(s)
+    the number '3' appears (1) time(s)
+    the number '5' appears (1) time(s)
+    the number '1' appears (1) time(s)
+
+Notice how it didn't repeat "the number 4 appears (2) time(s)" and "the number (2) appears (2) time(s)", simply because of how the hashmap works. To think through how we can do this using a hashmap, lets go back to the above data set. Looping through the data set, we must **check if the number exists in the hashmap**. If it doesn't, we must **place that number in the hashmap**. If it does, simply **increment value for that given key**. 
+
+Notice how I used bold, as these relate to the methods actually used. 
+
