@@ -1,4 +1,4 @@
-*Please note that I will be adding a lot more to this list as time goes along
+*Please note that I will be adding a lot more to this list as time goes along(add BigInteger, etc)
 
 Some classes are good to know in Java just for the sake of knowing them. In CodeQuest, it is important to know some classes and their methods that could be used to save a lot of time. Here is a list of the classes that I find very useful and use throughout my solutions.
 
@@ -76,4 +76,7 @@ Notice how it didn't repeat "the number 4 appears (2) time(s)" and "the number (
 Notice how I used bold, as these relate to the methods actually used. 
 
 ## HashMap methods
-Obviously there are important methods to come along with a HashMap. While there are many, I'm going to list the main ones that I use to solve these problems. In [Prob09(2013)](https://github.com/WarrenHighSchool/CodeQuestProblems/blob/master/src/cq2013/Prob09.java), we have to find mean, median and mode. We will be concentrating on the mode part. On the problem packet, it says that if there are multiple modes, they should be listed as well. We can use a hashmap to keep track of how the numbers and how many times certain specific numbers have appeared. **NOT FINISHED**
+Obviously there are important methods to come along with a HashMap. While there are many, I'm going to list the main ones that I use to solve these problems. In [Prob09(2013)](https://github.com/WarrenHighSchool/CodeQuestProblems/blob/master/src/cq2013/Prob09.java), we have to find mean, median and mode. We will be concentrating on the mode part. On the problem packet, it says that if there are multiple modes, they should be listed as well. We can use a hashmap to keep track of how the numbers and how many times certain specific numbers have appeared. 
+
+# containsKey(K);
+This method checks the current hashmap for if that get exists. This corresponds to "check if the number exists in the hashmap". If the hashmap does contain the key, it will return true. If the HashMap does not contain the key, it will return false. For our sakes, we will use !containsKey(k), since we are checking if something doesn't exist in the hashmap. **NOT FINISHED**
