@@ -50,6 +50,10 @@ In something like an ArrayList, and index could be used to access elements in th
 
 A common way to approach hashmaps and their data value could be a bit confusing at first, but as it is practiced more it becomes less and less confusing. The way I use hashmaps to store data is to take that bit of data, and check if it exists in the hashmap(`HashMap.hasKey()`). If it does not, create that key and set a value for it(is dependent upon the problem). If it does, then simply change that key's value appropriately(again, is dependent on what the problem is asking).
 
+Before using the HashMap, make sure to import it:
+
+`import java.util.HashMap;`
+
 ## Instantiating a HashMap
 Instantiation of a HashMap goes like so:
 
@@ -79,4 +83,22 @@ Notice how I used bold, as these relate to the methods actually used.
 Obviously there are important methods to come along with a HashMap. While there are many, I'm going to list the main ones that I use to solve these problems. In [Prob09(2013)](https://github.com/WarrenHighSchool/CodeQuestProblems/blob/master/src/cq2013/Prob09.java), we have to find mean, median and mode. We will be concentrating on the mode part. On the problem packet, it says that if there are multiple modes, they should be listed as well. We can use a hashmap to keep track of how the numbers and how many times certain specific numbers have appeared. 
 
 # containsKey(K);
-This method checks the current hashmap for if that get exists. This corresponds to "check if the number exists in the hashmap". If the hashmap does contain the key, it will return true. If the HashMap does not contain the key, it will return false. For our sakes, we will use !containsKey(k), since we are checking if something doesn't exist in the hashmap. **NOT FINISHED**
+This method checks the current hashmap for if that get exists. This corresponds to "check if the number exists in the hashmap". If the hashmap does contain the key, it will return true. If the HashMap does not contain the key, it will return false. For our sakes, we will use !containsKey(k), since we are checking if something doesn't exist in the hashmap. If something doesn't exist(hence the '!'), then we will put something in. 
+
+# put(K, V);
+This method essentially puts a key for a value. This corresponds to "place that number in the hashmap" and "increment value for that given key". This is because of how hashmaps work and how using put for an already existing key won't make a new key. Instead, it will change the value for that given key. So when I talk about "place that number in the hashmap", I mean that we know the key doesn't exist in the hashmap, so we make a new key and set it's value. When I talk about "increment value for that given key", what I really mean is grabbing the **value** for that key, and then setting that key to the **value plus one**. 
+
+**implement get(K) later** **NOT FINISHED**
+
+## Example
+    for(int i = 0; i < numbers.length; i++){
+        if(!modeMap.containsKey(numbers[i])){
+            modeMap.put(numbers[i], 0);
+        }
+        int count = modeMap.get(numbers[i]);
+        modeMap.put(numbers[i], count + 1);
+    }
+
+In this example, I am looping through the numbers array I created, and I have an empty hashmap named `modeMap`. Remember that the key is going to represent the number, and the value is going to represent how many time that number has appeared. The first thing is to check whether that number exists in the hashmap. If it does not, it will put in a key for that number and a value of 0. This is because in the next bit of code that runs, it increments that. Let's say that the key **does** exist in the hashmap, then it will skip the if statement, and simply increment the number. 
+
+The way that it increments the number is it simply **gets** the value for that key, and then sets that key's value to that number plus one. **NOT FINISHED**
