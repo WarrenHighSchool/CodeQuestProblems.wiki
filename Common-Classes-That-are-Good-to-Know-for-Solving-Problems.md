@@ -1,7 +1,13 @@
+# Table of Contents
+[java.text.DecimalFormat and java.math.RoundingMode]( #java.txt.DecimalFormat-and-java.math.RoundingMode)
+
+[java.util.HashMap](#java.util.HashMap)
+
 *Please note that I will be adding a lot more to this list as time goes along(add BigInteger, etc)
 
 Some classes are good to know in Java just for the sake of knowing them. In CodeQuest, it is important to know some classes and their methods that could be used to save a lot of time. Here is a list of the classes that I find very useful and use throughout my solutions.
 
+***
 ## java.text.DecimalFormat and java.math.RoundingMode
 ***
 
@@ -41,7 +47,7 @@ In the Prob04(2015) example mentioned earlier, we can using DecimalFormat to rou
         System.out.println(line + " = " + df.format(newTemp) + " C");
     }
 
-## java.util.HashMap
+## [java.util.HashMap](https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html)
 ***
 
 A full explanation of a HashMap can be found [here](https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html). A HashMap is a data structure that is a bit different from others. They have great benefits, but also could have weaknesses. A key and a value system is used, where the key could be considered as an index(in something like an ArrayList). A Hashmap has two data sets, which have each key map to a certain value. For example, if you wanted to count the amount of times the String "Meow" has appeared, you can set the hashmap key to "Meow", and the hashmap value to an integer. Every time "Meow" appeared, that value for that specific key would increment. 
@@ -88,7 +94,9 @@ This method checks the current hashmap for if that get exists. This corresponds 
 # put(K, V);
 This method essentially puts a key for a value. This corresponds to "place that number in the hashmap" and "increment value for that given key". This is because of how hashmaps work and how using put for an already existing key won't make a new key. Instead, it will change the value for that given key. So when I talk about "place that number in the hashmap", I mean that we know the key doesn't exist in the hashmap, so we make a new key and set it's value. When I talk about "increment value for that given key", what I really mean is grabbing the **value** for that key, and then setting that key to the **value plus one**. 
 
-**implement get(K) later** **NOT FINISHED**
+# get(K);
+This method gets whatever value that pertains for a certain key. In order to increment our number, we actually need to get that value for that key first, and set the key's value to that plus one. 
+
 
 ## Example
     for(int i = 0; i < numbers.length; i++){
@@ -101,4 +109,4 @@ This method essentially puts a key for a value. This corresponds to "place that 
 
 In this example, I am looping through the numbers array I created, and I have an empty hashmap named `modeMap`. Remember that the key is going to represent the number, and the value is going to represent how many time that number has appeared. The first thing is to check whether that number exists in the hashmap. If it does not, it will put in a key for that number and a value of 0. This is because in the next bit of code that runs, it increments that. Let's say that the key **does** exist in the hashmap, then it will skip the if statement, and simply increment the number. 
 
-The way that it increments the number is it simply **gets** the value for that key, and then sets that key's value to that number plus one. **NOT FINISHED**
+The way that it increments the number is it simply **gets** the value for that key, and then sets that key's value to that number plus one. By doing this, you can effectively **not finished**
